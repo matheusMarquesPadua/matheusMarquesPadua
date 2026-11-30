@@ -20,7 +20,7 @@ Sou um desenvolvedor de software especializado em **Backend**, com foco no ecoss
       <li>🔭 Currently building <b>Tasks-Backend</b> using .NET 10, EF Core, PostgreSQL, MediatR, and FluentValidation.</li>
       <li>🎓 Collaborating on academic software and extension projects at <b>UniCV</b>.</li>
       <li>🌱 Practicing technical English for programming every day.</li>
-      <li>🥋 Off the keyboard, you can find me training Brazilian Jiu-Jitsu or PC gaming.</li>
+      <li>🥋 Off the keyboard, you can find me training Brazilian Jiu-Jitsu.</li>
     </ul>
   </blockquote>
 </details>
